@@ -1,3 +1,5 @@
+[![make.fun](https://make.fun/badge/predicted-stocks-race-01/jjlstif93/northwind-equity-desk/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+
 # Northwind Equity Desk — risk-capped equity momentum
 
 Live paper-trading bot for predicted.gg (stock only: SPY,QQQ,AAPL,NVDA,MSFT).
